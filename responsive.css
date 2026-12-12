@@ -84,7 +84,8 @@
   }
 
   .hero-image {
-    object-position: center;
+    /* Show more of the group when the banner becomes taller on small screens. */
+    object-position: center 58%;
   }
 
   .two-column {
