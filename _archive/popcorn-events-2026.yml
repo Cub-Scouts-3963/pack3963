@@ -1,0 +1,49 @@
+# Archived from _data/events.yml after the 2026 popcorn campaign ended.
+# Restore and update these records when planning the next campaign.
+
+events:
+  - id: farmers-market-popcorn-2026
+    date: "2026-09-27"
+    date_label: Sunday, September 27
+    title: Popcorn Sale at Jefferson Park Farmers Market
+    time: 9:30 AM–1:30 PM
+    location: Jefferson Park Farmers Market, 4822 N Long Ave, Chicago
+    description: >-
+      Scouts can sign up for a shift to sell popcorn at the Jefferson Park Farmers Market.
+      Sign-up times are available throughout the market's four-hour window.
+    signup_label: Sign up for a popcorn shift
+    signup_url: https://forms.gle/P18z4Y4mc1pA6UXA7
+
+  - id: popcorn-order-forms-due-2026
+    kind: deadline
+    date: "2026-11-20"
+    date_label: Friday, November 20
+    title: Online Popcorn Sales End
+    time: Submit by end of day
+    location: Online
+    announcement: Popcorn sales end Friday, November 20 — make one more push!
+    description: >-
+      Online popcorn sales continue through Friday, November 20. Share the Scout's personal store
+      link with family and friends and help the Pack finish strong.
+    signup_label: View popcorn sales details
+    signup_url: /popcorn.html
+
+  - id: october-popcorn-market-2026
+    date: "2026-10-25"
+    date_label: Sunday, October 25
+    title: Popcorn Sales at Jefferson Park Sunday Market
+    time: 9:30 AM–1:30 PM
+    location: Jefferson (Thomas) Memorial Park
+    description: >-
+      Scouts may volunteer for an optional popcorn-sales shift at the Jefferson Park Sunday Market.
+      A signup link will be shared closer to the date.
+
+related_event_notes:
+  - id: den-meetings-pushmobile-practice-2026
+    archived_title: Den Meetings, Pushmobile Practice, and Popcorn Sales
+    archived_description: >-
+      Scouts will meet by den, practice for the Pushmobile Race, and participate in door-to-door
+      popcorn sales.
+
+  - id: december-parent-meeting-2026
+    archived_topic: popcorn fundraising
