@@ -161,12 +161,15 @@ events:
   - id: holiday-service-project-2026
     date: "2026-12-19"
     date_label: Saturday, December 19
-    title: Pack Service Project and Holiday Party
+    title: Pack Service Project, Holiday Party, and Potluck
     time: 9:30–11:00 AM
     location: meeting
     description: >-
-      Scouts will assemble bag lunches for a local food pantry, followed by live holiday music and
-      refreshments with Pack families and community members.
+      Scouts will assemble bag lunches for a local food pantry, followed by a Pack family potluck,
+      live holiday music, and time together with Pack families and community members. Families are
+      encouraged to use the signup form to share what they plan to bring.
+    signup_label: Sign up for the December 19 potluck
+    signup_url: https://docs.google.com/forms/d/e/1FAIpQLSdxIoOh9c32zZ4f7SjkWzmZwCdT4ke060bf5_dOopROYOM-Ag/viewform?usp=publish-editor
   - id: winter-break-2026
     date: "2026-12-26"
     date_label: Saturday, December 26
