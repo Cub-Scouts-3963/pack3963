@@ -19,17 +19,6 @@ events:
       - A healthy, portable snack such as trail mix, jerky, or apples
       - Sun protection, such as a hat or sunscreen
       - A small backpack for carrying your supplies
-  - id: farmers-market-popcorn-2026
-    date: "2026-09-27"
-    date_label: Sunday, September 27
-    title: Popcorn Sale at Jefferson Park Farmers Market
-    time: 9:30 AM–1:30 PM
-    location: Jefferson Park Farmers Market, 4822 N Long Ave, Chicago
-    description: >-
-      Scouts can sign up for a shift to sell popcorn at the Jefferson Park Farmers Market.
-      Sign-up times are available throughout the market's four-hour window.
-    signup_label: Sign up for a popcorn shift
-    signup_url: https://forms.gle/P18z4Y4mc1pA6UXA7
   - id: white-pines-camping-2026
     date: "2026-10-10"
     end_date: "2026-10-12"
@@ -57,12 +46,11 @@ events:
   - id: den-meetings-pushmobile-practice-2026
     date: "2026-10-03"
     date_label: Saturday, October 3
-    title: Den Meetings, Pushmobile Practice, and Popcorn Sales
+    title: Den Meetings and Pushmobile Practice
     time: 9:30–11:00 AM
     location: meeting
     description: >-
-      Scouts will meet by den, practice for the Pushmobile Race, and participate in door-to-door
-      popcorn sales.
+      Scouts will meet by den and practice for the Pushmobile Race.
   - id: den-meetings-regatta-prep-2026
     date: "2026-10-17"
     date_label: Saturday, October 17
@@ -71,19 +59,6 @@ events:
     location: meeting
     description: >-
       Regular den meetings will include preparation for the Pack's November Raingutter Regatta.
-  - id: popcorn-order-forms-due-2026
-    kind: deadline
-    date: "2026-11-20"
-    date_label: Friday, November 20
-    title: Online Popcorn Sales End
-    time: Submit by end of day
-    location: Online
-    announcement: Popcorn sales end Friday, November 20 — make one more push!
-    description: >-
-      Online popcorn sales continue through Friday, November 20. Share the Scout's personal store
-      link with family and friends and help the Pack finish strong.
-    signup_label: View popcorn sales details
-    signup_url: /popcorn.html
   - id: ptac-pushmobile-race-2026
     date: "2026-10-24"
     date_label: Saturday, October 24
@@ -93,15 +68,6 @@ events:
     description: >-
       Pack 3963 Scouts will participate in the PTAC Pushmobile Race. Please arrive ready to race
       and support the Pack team.
-  - id: october-popcorn-market-2026
-    date: "2026-10-25"
-    date_label: Sunday, October 25
-    title: Popcorn Sales at Jefferson Park Sunday Market
-    time: 9:30 AM–1:30 PM
-    location: Jefferson (Thomas) Memorial Park
-    description: >-
-      Scouts may volunteer for an optional popcorn-sales shift at the Jefferson Park Sunday Market.
-      A signup link will be shared closer to the date.
   - id: october-den-meetings-2026
     date: "2026-10-31"
     date_label: Saturday, October 31
@@ -178,8 +144,8 @@ events:
     time: 6:00–7:00 PM
     location: Venue to be confirmed (previously 6038 W Irving Park Rd, Chicago)
     description: >-
-      Monthly Pack parent meeting. Follow up on treasury reconciliation, popcorn fundraising,
-      co-ed Pack approval, charter renewal, loaner camping equipment, safety planning, and
+      Monthly Pack parent meeting. Follow up on treasury reconciliation, co-ed Pack approval,
+      charter renewal, loaner camping equipment, safety planning, and
       upcoming winter and spring activities. December 7 was agreed at the November meeting;
       the time follows the usual meeting schedule, and the location still needs confirmation.
     signup_label: View meeting on Pack Google Calendar
@@ -195,12 +161,15 @@ events:
   - id: holiday-service-project-2026
     date: "2026-12-19"
     date_label: Saturday, December 19
-    title: Pack Service Project and Holiday Party
+    title: Pack Service Project, Holiday Party, and Potluck
     time: 9:30–11:00 AM
     location: meeting
     description: >-
-      Scouts will assemble bag lunches for a local food pantry, followed by live holiday music and
-      refreshments with Pack families and community members.
+      Scouts will assemble bag lunches for a local food pantry, followed by a Pack family potluck,
+      live holiday music, and time together with Pack families and community members. Families are
+      encouraged to use the signup form to share what they plan to bring.
+    signup_label: Sign up for the December 19 potluck
+    signup_url: https://docs.google.com/forms/d/e/1FAIpQLSdxIoOh9c32zZ4f7SjkWzmZwCdT4ke060bf5_dOopROYOM-Ag/viewform?usp=publish-editor
   - id: winter-break-2026
     date: "2026-12-26"
     date_label: Saturday, December 26
